@@ -113,7 +113,7 @@ Eight derived features created before model training:
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/YOUR_USERNAME/student-performance-predictor.git
+git clone https://github.com/sarvagya7/student-performance-predictor.git
 cd student-performance-predictor
 ```
 
